@@ -10,3 +10,4 @@ sqlmodel
 mediapipe
 streamlit-authenticator==0.4.2
 insightface
+onnxruntime
